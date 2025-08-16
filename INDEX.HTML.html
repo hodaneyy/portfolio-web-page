@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio-ga Aadan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #007BFF, #00D4FF);
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.about, .projects, .contact {
+    padding: 30px;
+    text-align: center;
+}
+
+.profile-img {
+    width: 150px;
+    border-radius: 50%;
+    margin-top: 15px;
+}
+
+.project-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    width: 300px;
+}
+
+.project img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #007BFF;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+
+</style>
+<body>
+    <header>
+        <div class="container">
+            <h1>Ku Soo Dhawoow Portfolio-gayga</h1>
+            <p>Waxaan ahay naqshadeeye & horumariye web</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <h2>Wax yar iga ogow</h2>
+        <p>Magacaygu waa Hodan, waxaan sameeyaa website-yo casri ah oo leh naqshad soo jiidasho leh. Waxaan ku shaqeeyaa HTML, CSS iyo JavaScript.</p>
+        <img src="por.jpg" alt="Sawir Profile" class="profile-img">
+    </section>
+
+    <section class="projects">
+        <h2>Mashruucyadayda</h2>
+        <div class="project-list">
+            <div class="project">
+                <img src="ga.jpg" alt="Mashruuca 1">
+                <h3>Website Ganacsi</h3>
+                <p>Website loogu talagalay shirkad ganacsi oo casri ah.</p>
+            </div>
+            <div class="project">
+                <img src="ooo.jpg" alt="Mashruuca 2">
+                <h3>App Shaqo</h3>
+                <p>App fudud oo caawinaya maamulka shaqada.</p>
+            </div>
+            <div class="project">
+                <img src="jik.jpg" alt="Mashruuca 3">
+                <h3>Portfolio Shakhsi</h3>
+                <p>Portfolio soo bandhigaya xirfadaha shaqsiyeed.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <h2>Ila soo xidhiidh</h2>
+        <form>
+            <input type="text" placeholder="hodan happy" required>
+            <input type="email" placeholder="Hodan@gmail.com" required>
+            <textarea placeholder="Ku soo dhawoow boggeyga! Haddii aad rabto inaad ila soo xidhiidho, fadlan isticmaal foomkan ama iimaylka hoose ku qoran. Waxaan diyaar u ahay wada shaqayn, talo iyo mashaariic cusub." required></textarea>
+            <button type="submit">Dir Fariinta</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Hothan happy | Dhammaan xuquuqda waa la ilaaliyay</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+    alert("Ku soo dhawoow Portfolio-gayga!");
+});
+    </script>
+</body>
+</html>
